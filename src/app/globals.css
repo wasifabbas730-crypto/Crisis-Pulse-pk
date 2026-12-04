@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f6f7f5;
+  color: #14202e;
+}
+
+/* Crisp custom scrollbars for panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfd5ce;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa5b1;
+}
+
+/* Leaflet map container overrides */
+.leaflet-container {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #e8ece8;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(20, 32, 46, 0.14);
+  border: 1px solid #e2e5e1;
+}
+
+.leaflet-popup-content {
+  margin: 10px 12px;
+}
